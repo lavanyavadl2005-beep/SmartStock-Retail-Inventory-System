@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStock | Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <div>
+                <h2>SmartStock</h2>
+                <small>Inventory Manager</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="active">▦ Dashboard</a>
+            <a href="#inventory">▤ Inventory</a>
+            <a href="#add-product">＋ Add Product</a>
+            <a href="#alerts">⚠ Stock Alerts</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>SMART INVENTORY SYSTEM</p>
+            <small>Version 1.0</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Inventory Dashboard</h1>
+                <p>Welcome back! Here's your inventory overview.</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">A</div>
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+        <section id="dashboard" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Overview</h2>
+                    <p>Monitor your store performance</p>
+                </div>
+                <span class="live-status">● Live Inventory</span>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">▤</div>
+                    <p>Total Products</p>
+                    <h2 id="totalProducts">0</h2>
+                    <small>Products registered</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">▦</div>
+                    <p>Total Stock Units</p>
+                    <h2 id="totalStock">0</h2>
+                    <small>Available inventory</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">₹</div>
+                    <p>Inventory Value</p>
+                    <h2 id="inventoryValue">₹0.00</h2>
+                    <small>Current stock value</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">⚠</div>
+                    <p>Low Stock Items</p>
+                    <h2 id="lowStockCount">0</h2>
+                    <small>Requires attention</small>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="add-product" class="content-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Add New Product</h2>
+                    <p>Register a product in your inventory</p>
+                </div>
+                <span class="heading-icon">＋</span>
+            </div>
+
+            <form id="productForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Product Name</label>
+                        <input type="text" name="name"
+                            placeholder="Enter product name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>SKU / Product ID</label>
+                        <input type="text" name="sku"
+                            placeholder="Example: PRD101" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select name="category" required>
+                            <option value="">Select Category</option>
+                            <option>Electronics</option>
+                            <option>Stationery</option>
+                            <option>Home & Kitchen</option>
+                            <option>Clothing</option>
+                            <option>Personal Care</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Price (₹)</label>
+                        <input type="number" name="price"
+                            placeholder="Enter price" min="0.01"
+                            step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity</label>
+                        <input type="number" name="quantity"
+                            placeholder="Enter quantity" min="0"
+                            step="1" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-button">
+                    + Add Product
+                </button>
+
+            </form>
+        </section>
+
+        <section id="inventory" class="content-card">
+
+            <div class="card-heading inventory-heading">
+                <div>
+                    <h2>Product Inventory</h2>
+                    <p>Manage and monitor all your products</p>
+                </div>
+
+                <input type="search" id="searchInput"
+                    placeholder="Search products...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>SKU</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productTable">
+                        <tr>
+                            <td colspan="7">Loading inventory...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="alerts" class="content-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Stock Alerts</h2>
+                    <p>Products that need restocking</p>
+                </div>
+                <span class="heading-icon warning-icon">⚠</span>
+            </div>
+
+            <div id="alertList" class="alert-list">
+                <p>Loading stock alerts...</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 SmartStock Inventory Management System</p>
+            <small>Built with Java & Web Technologies</small>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

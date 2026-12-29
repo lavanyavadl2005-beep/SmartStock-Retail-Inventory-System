@@ -1,0 +1,22 @@
+name,sku,category,price,quantity
+Laptop,ELEC101,Electronics,45000.0,20
+Wireless Mouse,ELEC102,Electronics,799.0,12
+Keyboard,ELEC103,Electronics,1299.0,4
+USB Cable,ELEC104,Electronics,199.0,40
+Bluetooth Speaker,ELEC105,Electronics,2499.0,6
+Notebook,STAT201,Stationery,60.0,50
+Blue Pen,STAT202,Stationery,10.0,100
+Pencil Pack,STAT203,Stationery,35.0,3
+A4 Paper Ream,STAT204,Stationery,280.0,15
+Stapler,STAT205,Stationery,150.0,8
+Water Bottle,HOME301,Home & Kitchen,399.0,20
+Lunch Box,HOME302,Home & Kitchen,549.0,5
+Storage Container,HOME303,Home & Kitchen,199.0,2
+LED Bulb,HOME304,Home & Kitchen,120.0,30
+Cotton T-Shirt,FASH401,Clothing,599.0,18
+Jeans,FASH402,Clothing,1299.0,7
+Socks Pack,FASH403,Clothing,149.0,0
+Face Wash,CARE501,Personal Care,180.0,22
+Shampoo,CARE502,Personal Care,240.0,4
+Hand Sanitizer,CARE503,Personal Care,75.0,14
+Smart Watch ELEC106 Electronics 2999 15,ELEC106,Electronics,2999.0,15
